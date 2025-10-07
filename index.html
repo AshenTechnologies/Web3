@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ashen Technologies LLC</title>
+  <meta name="description" content="Ashen Technologies LLC builds flexible electrochromic materials and devices for beauty, wearables, and smart surfaces.">
+  <meta property="og:title" content="Ashen Technologies LLC">
+  <meta property="og:description" content="Flexible electrochromics for beauty, wearables, and smart surfaces.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="/assets/og.png">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>.fade-in{animation:fade .9s ease-out both}@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}</style>
+</head>
+<body class="bg-white text-neutral-900">
+  <header class="sticky top-0 z-40 backdrop-blur bg-white/70 border-b border-neutral-200">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <a href="#home" class="flex items-center gap-3 font-semibold tracking-tight">
+        <img src="/assets/favicon.svg" alt="Ashen logo" class="h-8 w-8 rounded-xl">
+        <span>Ashen Technologies LLC</span>
+      </a>
+      <nav class="hidden md:flex items-center gap-8 text-sm">
+        <a href="#solutions" class="hover:text-neutral-600">Solutions</a>
+        <a href="#technology" class="hover:text-neutral-600">Technology</a>
+        <a href="#about" class="hover:text-neutral-600">About</a>
+        <a href="#contact" class="px-3 py-1.5 rounded-xl bg-neutral-900 text-white hover:bg-neutral-800">Contact</a>
+      </nav>
+      <button id="menuBtn" class="md:hidden inline-flex items-center justify-center h-10 w-10 rounded-lg border border-neutral-300" aria-label="Open menu">≡</button>
+    </div>
+    <div id="mobileMenu" class="md:hidden hidden border-t border-neutral-200">
+      <div class="max-w-7xl mx-auto px-4 py-3 grid gap-3 text-sm">
+        <a href="#solutions" class="py-2">Solutions</a>
+        <a href="#technology" class="py-2">Technology</a>
+        <a href="#about" class="py-2">About</a>
+        <a href="#contact" class="py-2">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <section id="home" class="relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 lg:py-28">
+      <div class="grid lg:grid-cols-2 gap-12 items-center">
+        <div class="fade-in">
+          <h1 class="text-3xl sm:text-4xl lg:text-5xl font-semibold tracking-tight leading-tight">Color that moves with you.</h1>
+          <p class="mt-4 text-neutral-600 max-w-prose">Ashen Technologies builds ultra‑thin, flexible electrochromic films that switch color with a tap—designed for beauty, wearables, and smart surfaces. Low‑voltage, fast switching, and production‑ready materials.</p>
+          <div class="mt-8 flex flex-wrap gap-3">
+            <a href="#contact" class="px-4 py-2.5 rounded-xl bg-neutral-900 text-white hover:bg-neutral-800">Get in touch</a>
+            <a href="#technology" class="px-4 py-2.5 rounded-xl border border-neutral-300 hover:bg-neutral-50">See the tech</a>
+          </div>
+        </div>
+        <div class="fade-in lg:justify-self-end">
+          <div class="aspect-[4/3] w-full max-w-xl rounded-3xl border shadow-sm bg-gradient-to-br from-neutral-50 to-neutral-100 flex items-center justify-center">
+            <div class="text-center p-10">
+              <img src="/assets/hero.png" alt="Product mockup" class="mx-auto mb-6 rounded-2xl shadow-sm">
+              <p class="text-sm text-neutral-600 max-w-sm">Replace this image with product shots or a short looped video when ready.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="solutions" class="py-20 border-t border-neutral-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl sm:text-3xl font-semibold tracking-tight">Solutions</h2>
+      <div class="mt-10 grid md:grid-cols-3 gap-6">
+        <div class="rounded-2xl border p-6"><h3 class="font-medium">Cosmetic Overlays</h3><p class="mt-2 text-sm text-neutral-600">Switchable color nail overlays and accents. Low power, fast switching, sealed for daily wear.</p></div>
+        <div class="rounded-2xl border p-6"><h3 class="font-medium">Wearables</h3><p class="mt-2 text-sm text-neutral-600">Flexible displays for bands, patches, and labels. Thin, light, and durable.</p></div>
+        <div class="rounded-2xl border p-6"><h3 class="font-medium">Smart Surfaces</h3><p class="mt-2 text-sm text-neutral-600">Architectural accents and interactive packaging using safe, low‑voltage films.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="technology" class="py-20 border-t border-neutral-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl sm:text-3xl font-semibold tracking-tight">Technology</h2>
+      <div class="mt-8 grid lg:grid-cols-2 gap-10">
+        <div class="rounded-2xl border p-6">
+          <h3 class="font-medium">Flexible Electrochromics</h3>
+          <ul class="mt-2 space-y-2 text-sm text-neutral-700 list-disc pl-5">
+            <li>Anodic ECPs (C/Y/M) and cathodic viologen gels</li>
+            <li>Neutral shading via WO3/NiO</li>
+            <li>Typical drive: ±0.9–1.2 V, &lt;1 s switch</li>
+            <li>Total thickness: 15–200 µm</li>
+          </ul>
+        </div>
+        <div class="rounded-2xl border p-6">
+          <h3 class="font-medium">Manufacturing</h3>
+          <ul class="mt-2 space-y-2 text-sm text-neutral-700 list-disc pl-5">
+            <li>Coating: blade/spin/printable inks</li>
+            <li>Encapsulation: UV acrylate + barrier film</li>
+            <li>Substrates: ITO‑PET, silver nanowires</li>
+            <li>Tabs: low‑profile conductive adhesive</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="py-20 border-t border-neutral-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl sm:text-3xl font-semibold tracking-tight">About Ashen</h2>
+      <div class="mt-8 grid md:grid-cols-3 gap-6">
+        <div class="rounded-2xl border p-6"><p class="text-sm text-neutral-600">Founded</p><p class="text-lg font-medium">2025</p></div>
+        <div class="rounded-2xl border p-6"><p class="text-sm text-neutral-600">HQ</p><p class="text-lg font-medium">USA (remote‑friendly)</p></div>
+        <div class="rounded-2xl border p-6"><p class="text-sm text-neutral-600">Status</p><p class="text-lg font-medium">R&amp;D + pilots</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="py-20 border-t border-neutral-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl sm:text-3xl font-semibold tracking-tight">Contact</h2>
+      <p class="mt-3 text-neutral-600 max-w-prose">Have a project in mind? Tell us a little about it and how to reach you.</p>
+      <form action="https://formspree.io/f/your-id" method="POST" class="mt-8 grid gap-4 max-w-2xl">
+        <div class="grid md:grid-cols-2 gap-4">
+          <label class="grid gap-1 text-sm">Name
+            <input name="name" required class="h-11 rounded-xl border px-3" placeholder="Your name">
+          </label>
+          <label class="grid gap-1 text-sm">Email
+            <input type="email" name="email" required class="h-11 rounded-xl border px-3" placeholder="you@company.com">
+          </label>
+        </div>
+        <label class="grid gap-1 text-sm">Company (optional)
+          <input name="company" class="h-11 rounded-xl border px-3" placeholder="Company or project name">
+        </label>
+        <label class="grid gap-1 text-sm">Message
+          <textarea name="message" rows="5" class="rounded-xl border px-3 py-2" placeholder="What are you building?"></textarea>
+        </label>
+        <button class="w-fit px-5 h-11 rounded-xl bg-neutral-900 text-white hover:bg-neutral-800">Send</button>
+        <p class="text-xs text-neutral-500">By submitting, you agree to our response by email. We do not sell your data.</p>
+      </form>
+    </div>
+  </section>
+
+  <footer class="border-t border-neutral-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 text-sm flex flex-col md:flex-row items-center justify-between gap-4">
+      <div class="flex items-center gap-2 text-neutral-600">
+        <img src="/assets/favicon.svg" class="h-7 w-7 rounded-lg" alt="A">
+        <span>© <span id="y"></span> Ashen Technologies LLC</span>
+      </div>
+      <div class="text-neutral-600 flex gap-4">
+        <a href="#contact" class="hover:text-neutral-900">Contact</a>
+        <a href="#" class="hover:text-neutral-900">Privacy</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const btn = document.getElementById('menuBtn');
+    const menu = document.getElementById('mobileMenu');
+    btn?.addEventListener('click', () => menu.classList.toggle('hidden'));
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
